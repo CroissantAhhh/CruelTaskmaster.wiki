@@ -1,11 +1,11 @@
 # `/`
 
-Splash page, info + direction to signing up/logging in for non-logged in users, displays workspaces for the logged in user
+Splash page, info + direction to signing up/logging in for non-logged in users, displays environments for the logged in user
 
-# `/workspace/:workspaceId`
+# `/environment/:environmentId`
 
-Page for a particular workspace of the user
+Page for a particular environment of the user
 
-# `/tasklist/:tasklistId`
+# `/job/:jobId`
 
-Page for a particular task list of the user
+Page for a particular job of the user
