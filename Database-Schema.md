@@ -1,1 +1,1 @@
-![Database Visual](https://media.discordapp.net/attachments/902344191332450355/910250009990156348/Screen_Shot_2021-11-16_at_11.28.29_AM.png)
+![Database Visual](https://media.discordapp.net/attachments/902344191332450355/910268471735099493/Screen_Shot_2021-11-16_at_12.41.48_PM.png)
