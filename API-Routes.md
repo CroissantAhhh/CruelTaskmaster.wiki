@@ -1,28 +1,21 @@
-# Workspaces
+# Environments
 
-* `GET /workspaces/byUser/:userId` - Gets all workspaces that belong to a user
-* `POST /workspaces` - Creates a new workspace
-* `PUT /workspaces/:workspaceId` - Edits a workspace
-* `DELETE /workspaces/:workspaceId` - Deletes a workspace, and everything associated with it
+* `GET /environments/byUser/:userId` - Gets all environments that belong to a user
+* `POST /environments` - Creates a new environment
+* `PUT /environments/:environmentId` - Edits an environment
+* `DELETE /environment/:environmentId` - Deletes an environment, and everything associated with it
 
-# TaskLists
+# Jobs
 
-* `GET /tasklists/byWorkspace/:workspaceId` - Gets all task lists that belong to a workspace
-* `POST /tasklists` - Creates a new task list, under a workspace
-* `PUT /tasklists/:tasklistId` - Edits the details of a task list
-* `DELETE /tasklists/:tasklistId` - Deletes a task list and, everything associated with it
+* `GET /jobs/byEnvironment/:environmentId` - Gets all jobs that belong to an environment
+* `POST /jobs` - Creates a new job, under an environment
+* `PUT /jobs/:jobId` - Edits the details of a job
+* `DELETE /jobs/:jobId` - Deletes a job and, everything associated with it
 
 # Tasks
 
-* `GET /tasks/byTasklist/:tasklistId` - Gets all tasks that belong to a task list
-* `POST /task` - Creates a new task, under a task list
+* `GET /tasks/byJob/:jobId` - Gets all tasks that belong to a job
+* `POST /task` - Creates a new task, under a job
 * `PUT /tasks/:taskId` - Edits the details of a task
-* `DELETE /tasks/:taskId` - Deletes a task, and everything associated with it
-
-# TaskNotes
-
-* `GET /tasknotes/byTask/:taskId` - Gets all task notes that belong to a task
-* `POST /tasklists` - Creates a new task note, under a task
-* `PUT /tasklists/:tasklistId` - Edits the details of a task note
-* `DELETE /tasklists/:tasklistId` - Deletes a task note
+* `DELETE /tasks/:taskId` - Deletes a task
 
