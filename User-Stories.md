@@ -24,7 +24,15 @@
 * I will be able to edit the title of any of my jobs
 * I will be able to delete any of my jobs
 
-# Story 4: Tasks
+# Story 4: Sections
+
+* When viewing one of my job board pages, I will have the option to add a new section to it
+* A modal form will pop out only requiring that I give the new section a title
+* Once created, the newly created section will appear to the right of the current sections
+* Sections may be rearranged in any order
+* Sections may be edited and deleted
+
+# Story 5: Tasks
 
 * When viewing one of my job board pages, I will have the option to add a new task to it
 * A modal form will pop out, only requiring that I give the new task a title, the content field is optional
